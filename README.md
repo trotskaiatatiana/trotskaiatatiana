@@ -1,16 +1,19 @@
-## Hi there 👋
+## Привет! Я QA-инженер 👋
 
-<!--
-**trotskaiatatiana/trotskaiatatiana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Немного обо мне
+Я выбрала профессию QA, потому что мне нравится анализировать работу систем, находить ошибки и помогать улучшать качество продуктов. Мне близок системный подход к решению задач, внимание к деталям и аналитическое мышление.
+У меня есть опыт работы специалистом по контролю качества в EdTech. Я анализировала обратную связь пользователей, проводила проверки рабочих процессов, составляла баг-репорты и предлагала улучшения.
+Я завершила обучение ручному тестированию и сейчас развиваюсь в направлении автоматизации тестирования. Хочу развивать технические навыки и расти как QA-инженер.
 
-Here are some ideas to get you started:
+## Технологии и инструменты
+Язык программирования: Python
+Тестирование: Pytest, API Testing
+Библиотеки: Requests
+Отчётность: Allure
+Системы контроля версий: Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Контакты
+GitHub: trotskaiatatiana
+Telegram: https://t.me/trotskaiatatiana
+Email: trotskaiatatiana@gmail.com
+Статус: Открыта к предложениям на позицию QA Engineer.
